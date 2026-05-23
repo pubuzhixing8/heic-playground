@@ -1,0 +1,20 @@
+{
+  "name": "heic-playground",
+  "private": true,
+  "version": "0.0.0",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "demo:node": "node scripts/node-heic-demo.js"
+  },
+  "dependencies": {
+    "ffmpeg-static": "^5.2.0",
+    "libheif-js": "^1.19.8",
+    "pngjs": "^7.0.0"
+  },
+  "devDependencies": {
+    "typescript": "^5.5.4",
+    "vite": "^5.4.0"
+  }
+}
